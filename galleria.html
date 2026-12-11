@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Galleria fotografica di Giorgio “Fico” Piazza e della Premiata Forneria Marconi.">
+  <title>Galleria — Giorgio “Fico” Piazza</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Giorgio Fico Piazza — Home">
+      <img src="assets/logo.png" width="719" height="258" alt="Giorgio Fico Piazza">
+    </a>
+  </header>
+  <nav class="nav" aria-label="Navigazione principale">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="storia.html">Biografia</a>
+      <a href="discografia.html">Discografia</a>
+      <a href="autumn-shades.html">Album</a>
+      <a href="concerti.html">Concerti</a>
+      <a href="galleria.html" aria-current="page">Galleria</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="page-hero wrap">
+      <p class="section-kicker">Galleria</p>
+      <h1>Immagini</h1>
+      <p class="hero-copy">Anteprime uniformi delle fotografie di Giorgio Piazza e della PFM. Seleziona un’immagine per aprirla intera.</p>
+    </header>
+
+    <section class="section section--compact">
+      <div class="wrap gallery-grid" aria-label="Fotografie">
+        <button class="gallery-item" type="button" data-gallery-image aria-label="Ingrandisci: ritratto di Giorgio Piazza con il basso">
+          <img src="assets/giorgio-piazza-commons.jpg" width="715" height="1069" alt="Ritratto di Giorgio Piazza con il basso" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-image aria-label="Ingrandisci: Giorgio Piazza mentre suona il basso dal vivo">
+          <img src="assets/fico-live.jpeg" width="900" height="710" alt="Giorgio Piazza mentre suona il basso dal vivo" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-image aria-label="Ingrandisci: Giorgio Piazza accanto a un chitarrista">
+          <img src="assets/fico-archive.jpeg" width="560" height="862" alt="Giorgio Piazza accanto a un chitarrista durante un'esibizione" loading="lazy">
+        </button>
+        <button class="gallery-item" type="button" data-gallery-image aria-label="Ingrandisci: Premiata Forneria Marconi nel 1972">
+          <img src="assets/pfm-1972.jpg" width="960" height="431" alt="La Premiata Forneria Marconi nel 1972" loading="lazy">
+        </button>
+      </div>
+    </section>
+
+    <dialog class="image-viewer" data-gallery-viewer aria-label="Immagine ingrandita">
+      <div class="image-viewer__content">
+        <button class="image-viewer__close" type="button" data-gallery-close>Esci</button>
+        <img data-gallery-viewer-image alt="">
+      </div>
+    </dialog>
+
+    <section class="section section--shade">
+      <div class="wrap">
+        <p class="section-kicker">Fonti e crediti</p>
+        <ul class="source-list">
+          <li>Ritratto di Giorgio Piazza: X1mband, <a href="https://commons.wikimedia.org/wiki/File:Giorgio_Piazza.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+          <li>Foto della PFM del 1972: <a href="https://commons.wikimedia.org/wiki/File:Premiata_Forneria_Marconi_-_1972.jpg">Wikimedia Commons</a>, indicata come pubblico dominio.</li>
+          <li>Le altre immagini appartengono all’archivio locale del sito; la fonte originaria non è riportata nei file disponibili.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Giorgio “Fico” Piazza · <a href="index.html">Home</a> · <a href="storia.html">Biografia</a></p>
+  </footer>
+</body>
+</html>
